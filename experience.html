@@ -13,6 +13,31 @@
 
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
+
+  <style>
+    /* Education section visibility and layout fix */
+    .education-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      width: 100%;
+    }
+
+    .education-card {
+      display: block !important;
+      visibility: visible !important;
+      opacity: 1 !important;
+      transform: none !important;
+      height: auto;
+      min-width: 0;
+    }
+
+    @media (max-width: 600px) {
+      .education-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 
 <body data-page="experience">
@@ -43,9 +68,15 @@
   </header>
 
   <main>
+
+    <!-- Page Hero -->
     <section class="page-hero wrap">
       <p class="eyebrow" data-reveal>Experience</p>
-      <h1 data-reveal style="--delay: .05s;">My learning journey, education, and technical growth.</h1>
+
+      <h1 data-reveal style="--delay: .05s;">
+        My learning journey, education, and technical growth.
+      </h1>
+
       <p class="lead" data-reveal style="--delay: .1s;">
         Building practical skills in computer science, artificial intelligence, machine learning, and software development through continuous learning and hands-on projects.
       </p>
@@ -62,9 +93,11 @@
 
         <article class="timeline-item">
           <span class="timeline-dot" aria-hidden="true"></span>
+
           <p class="timeline-role">AI & ML Project Development</p>
           <p class="timeline-org">Personal and Hackathon Projects</p>
           <p class="timeline-date">2026 - Present</p>
+
           <p>
             Exploring artificial intelligence and building practical applications, including AI-powered project mentoring and smart farming assistance solutions.
           </p>
@@ -72,9 +105,11 @@
 
         <article class="timeline-item">
           <span class="timeline-dot" aria-hidden="true"></span>
+
           <p class="timeline-role">Programming & Data Structures</p>
           <p class="timeline-org">Self-Learning and Practice</p>
           <p class="timeline-date">2025 - Present</p>
+
           <p>
             Developing programming fundamentals in Python, Java, and C while learning data structures, algorithms, problem-solving, and object-oriented programming.
           </p>
@@ -82,9 +117,11 @@
 
         <article class="timeline-item">
           <span class="timeline-dot" aria-hidden="true"></span>
+
           <p class="timeline-role">Web Development</p>
           <p class="timeline-org">Hands-on Learning and Projects</p>
           <p class="timeline-date">2025 - Present</p>
+
           <p>
             Learning frontend development and working with technologies such as HTML, CSS, JavaScript, React, and TypeScript to create web applications.
           </p>
@@ -94,27 +131,32 @@
     </section>
 
     <!-- Education -->
-    <section class="section wrap">
-      <div class="section-head" data-reveal>
+    <section class="section wrap" id="education">
+
+      <div class="section-head">
         <p class="eyebrow">Education</p>
         <h2>Academic Background</h2>
       </div>
 
-      <div class="skills-grid">
+      <div class="education-grid">
 
         <!-- B.Tech -->
-        <article class="card skill-col" data-reveal style="--delay: .05s;">
-          <h3>Bachelor of Technology in Computer Science and Engineering (AI & ML)</h3>
+        <article class="card skill-col education-card">
+          <h3>
+            Bachelor of Technology in Computer Science and Engineering (AI & ML)
+          </h3>
+
           <p>Parul University, Vadodara, Gujarat</p>
           <p>Currently Pursuing</p>
         </article>
 
         <!-- Class 12 -->
-        <article class="card skill-col" data-reveal style="--delay: .1s;">
+        <article class="card skill-col education-card">
           <h3>Class 12 (Intermediate)</h3>
+
           <p>Sri Chaitanya Junior Kalasala</p>
           <p>Rangareddy, Telangana</p>
-          <p>817 Marks</p>
+          <p><strong>817 Marks</strong></p>
         </article>
 
       </div>
@@ -136,28 +178,37 @@
 
         <article class="card skill-col" data-reveal style="--delay: .1s;">
           <h3>Artificial Intelligence</h3>
-          <p>Exploring generative AI, AI-powered applications, and practical use cases.</p>
+          <p>
+            Exploring generative AI, AI-powered applications, and practical use cases.
+          </p>
         </article>
 
         <article class="card skill-col" data-reveal style="--delay: .15s;">
           <h3>Data Structures & Algorithms</h3>
-          <p>Learning algorithmic problem-solving and practicing coding challenges.</p>
+          <p>
+            Learning algorithmic problem-solving and practicing coding challenges.
+          </p>
         </article>
 
         <article class="card skill-col" data-reveal style="--delay: .2s;">
           <h3>Continuous Learning</h3>
-          <p>Improving programming, web development, and software engineering skills through hands-on practice.</p>
+          <p>
+            Improving programming, web development, and software engineering skills through hands-on practice.
+          </p>
         </article>
 
       </div>
     </section>
+
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>&copy; <span class="js-year"></span> Siddhartha Reddy</p>
       <p><a href="contact.html">Next: Contact</a></p>
     </div>
   </footer>
+
 </body>
 </html>
